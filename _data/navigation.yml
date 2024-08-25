@@ -6,22 +6,22 @@
 
 main:
   - title: "Publications"
-    url: /publications/
+    url: "#publications"
+
+  - title: "Working Papers"
+    url: "#working_paper"
+
+  - title: "Work in Progress"
+    url: "#workinprogress"
 
   - title: "Talks"
-    url: /talks/    
+    url: "#talks"    
 
   - title: "Teaching"
-    url: /teaching/    
-    
-  - title: "Portfolio"
-    url: /portfolio/
-        
-  - title: "Blog Posts"
-    url: /year-archive/
-    
-  - title: "CV"
-    url: /cv/
+    url: "#teaching"   
+            
+  # - title: "CV"
+  #   url: /cv/
     
   - title: "Guide"
     url: /markdown/

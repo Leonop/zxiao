@@ -14,6 +14,7 @@ redirect_from:
 * **M.S. in Business Analytics & Information Systems**, University of South Florida, 2019
 * **M.S. in Finance** (Minor: Business Analytics & Information Systems), University of South Florida, 2018
 * **B.S. in Electrical Engineering**, Wuhan University of Science and Technology, 2014
+<br>
 
 ## Academic Experience
 ### Visiting Assistant Professor
@@ -21,6 +22,7 @@ redirect_from:
 *Aug 2024 - Present*  
 * Duties include teaching FINN36003 Corporate Finance (3 Sections).
 * Supervisor: Alexey Markov
+<br>
 
 ### Instructor
 **University of South Florida, Tampa, FL**  
@@ -33,18 +35,21 @@ redirect_from:
   * FIN 3403, Fall 2022: Principles of Finance
   * FIN 4461, Spring 2022: Financial Statement Analysis
 * Supervisor: Jared Williams
+<br>
 
 ### Research Assistant
 **University of South Florida, Tampa, FL**  
 *Jan 2019 - Dec 2021*  
 * Duties included using RPA and Scrapy techniques to collect analysts' conference activities from "thefly.com". The work was published in the Journal of Finance in 2022.
 * Supervisor: Daniel Bradley
+<br>
 
 ### Teaching Assistant
 **University of South Florida, Tampa, FL**  
 *Jan 2017 - Jan 2019*  
 * Duties included grading assignments, exams, and providing constructive feedback.
 * Supervisor: Jianping Qi
+<br>
 
 ## Skills
 * **Problem Solving**: Strong analytical and critical thinking abilities to tackle complex issues.
@@ -54,36 +59,34 @@ redirect_from:
   * **C++**: Skilled in object-oriented programming and algorithm development.
 * **Cloud Computing with Big Data**: Hands-on experience with cloud platforms and big data technologies.
 * **Machine Learning/Deep Learning**: Knowledgeable in building and deploying machine learning models.
-
-Skills
-======
-* **Problem Solving**: Strong analytical and critical thinking abilities to tackle complex issues.
-* **Coding**:
-  * **Python**: Proficient in data analysis, scripting, and automation.
-  * **Stata**: Experienced in statistical analysis and econometrics.
-  * **C++**: Skilled in object-oriented programming and algorithm development.
-* **Cloud Computing with Big Data**: Hands-on experience with cloud platforms and big data technologies.
-* **Machine Learning/Deep Learning**: Knowledgeable in building and deploying machine learning models.
 <br>
+
+## <a id="Publications"></a>Publications
 
 Publications
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
+rtyryf  <ul>{% for post in site.talks reversed %}
+    {% include archive-single-talk-cv.html  %}
   {% endfor %}</ul>
-  
+<br>
+
+## <a id="Talks"></a>Talks
+
 Talks
 ======
   <ul>{% for post in site.talks reversed %}
     {% include archive-single-talk-cv.html  %}
   {% endfor %}</ul>
-  
+<br>
+
+## <a id="Teaching"></a>Teaching
+
 Teaching
 ======
   <ul>{% for post in site.teaching reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
-  
+
 Service and leadership
 ======
 * Currently signed in to 43 different slack teams

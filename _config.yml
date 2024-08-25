@@ -12,9 +12,9 @@ title                    : "Zicheng Xiao (Leo)"
 title_separator          : "-"
 name                     : &name "Zicheng Xiao"
 description              : &description "personal description"
-url                      : https://zichengx.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+url                      : https://zxiao.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/zichengx.github.io"
+repository               : "Leon0p/zxiao.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -43,12 +43,12 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "academicpages"
+  github           : "zxiao"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
   # Social media
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  # bluesky          : "bsky.app" # Replace this with you Bluesky username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
@@ -215,7 +215,10 @@ collections:
   publications:
     output: true
     permalink: /:collection/:path/
-  portfolio:
+  workingpapers:
+    output: true
+    permalink: /:collection/:path/
+  workinprogress:
     output: true
     permalink: /:collection/:path/
   talks:
@@ -261,10 +264,19 @@ defaults:
       author_profile: true
       share: true
       comments: true
-  # _portfolio
+  # _working_paper
   - scope:
       path: ""
-      type: portfolio
+      type: working_paper
+    values:
+      layout: single
+      author_profile: true
+      share: true
+      comment: true
+  # _workinprogress
+  - scope:
+      path: ""
+      type: workinprogress
     values:
       layout: single
       author_profile: true
