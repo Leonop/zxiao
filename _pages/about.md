@@ -13,9 +13,8 @@ I am interested in impact of harnessing advanced financial technology and big da
 
 ## Research Activities
 <p style="text-align: justify;">
-My research has been accepted in Review of Financial Studies and has been presented at pretigious conference, such as the FMA annual meeting, Asia/Pacific FMA, FIRS, Texas A&M Young Scholars Conference, Southern Finance Association, Florida Finance Conference et al.
+My research has been accepted in Review of Financial Studies and has been presented at pretigious conference, such as the FMA annual meeting, Asia/Pacific FMA, FIRS, Texas A&M Young Scholars Conference, Southern Finance Association, Asia/Pacific FMA, Florida Finance Conference et al. It also has been featured on Bloomberg, Epoch Times, Money.com.
 </p>
-<br>
 
 ## Education
 * **Ph.D. in Finance** (Support Major: Information Systems), University of South Florida, 2024
