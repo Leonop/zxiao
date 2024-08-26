@@ -1,9 +1,10 @@
 ---
-title: "Does A Firm Pay For Being Different? Firms’ Unique Information Environment And Information Processing Cost, 2023"
+title: "Does A Firm Pay For Being Different? Firms’ Unique Information Environment And Information Processing Cost, 2024"
 collection: working_paper
 category: manuscripts
 # permalink: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4723491
-excerpt: 'This paper is about the number 1. The number 2 is left for future work.'
+link: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4723491
+# excerpt: 'This paper is about the number 1. The number 2 is left for future work.'
 date: 2024-2-21
 venue: 'Working Paper'
 layout: archive-single-cv

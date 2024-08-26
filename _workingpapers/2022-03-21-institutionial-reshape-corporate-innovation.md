@@ -1,5 +1,5 @@
 ---
-title: "Do Institutional Investors Reshape Innovation Effort? Evidence From China, 2021"
+title: "Do Institutional Investors Reshape Innovation Effort? Evidence From China, 2021 with Tianjiao Yu"
 collection: working_paper
 category: manuscripts
 permalink: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4006802

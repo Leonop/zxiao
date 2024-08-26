@@ -87,9 +87,14 @@ My research has been accepted in Review of Financial Studies and has been presen
 * Supervisor: Jianping Qi
 <br>
 
-Service and leadership
+## Service and leadership
+**Session Chair: Financial Management Association Annual Meeting, 2024, Grapevine TX**
+* Information Quality & Market Efficiency*
+* Oct 19th, 2024
+  
+**Session Chair: Southern Finance Association Annual Meeting, Palm Beach Gardens, FL**
+* Market Dynamics and Real Estate
+* Nov 23rd, 2024
+<br>
 
-
-======
-* Currently signed in to 43 different slack teams
 

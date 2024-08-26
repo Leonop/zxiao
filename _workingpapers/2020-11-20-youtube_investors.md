@@ -2,8 +2,9 @@
 title: "Does It Pay to Follow Investment Advice on YouTube?, 2020"
 collection: working_paper
 category: manuscripts
-permalink: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4006791
-excerpt: 'This paper is about the number 1. The number 2 is left for future work.'
+# permalink: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4006791
+link: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4006791
+# excerpt: 'This paper is about the number 1. The number 2 is left for future work.'
 date: 2020-12-20
 layout: archive-single-cv
 venue: 'Working Paper'
