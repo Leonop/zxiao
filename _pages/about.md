@@ -28,7 +28,7 @@ My research has been accepted in Review of Financial Studies and has been presen
 * Supervisor: Alexey Markov
 <br>
 
-## Instructor
+### Instructor
 **University of South Florida, Tampa, FL**  
 *Jan 2022 - Aug 2024*  
 * Duties include teaching undergraduate students in various subjects:
