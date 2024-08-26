@@ -16,11 +16,3 @@ location: "Tampa, U.S."
   * FIN 3403, Fall 2022: Principles of Finance
   * FIN 4461, Spring 2022: Financial Statement Analysis
   
-Heading 1
-======
-
-Heading 2
-======
-
-Heading 3
-======

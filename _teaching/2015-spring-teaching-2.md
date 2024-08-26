@@ -10,11 +10,3 @@ location: "Fayetteville, AR"
 
 Duties include teaching FINN36003 Corporate Finance (3 Sections).
 
-Heading 1
-======
-
-Heading 2
-======
-
-Heading 3
-======
