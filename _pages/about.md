@@ -28,7 +28,7 @@ My research has been accepted in Review of Financial Studies and has been presen
 **University of Arkansas, Fayetteville, AR**  
 *Aug 2024 - Present*  
 * Duties include teaching FINN36003 Corporate Finance (3 Sections).
-* Supervisor: Alexey Markov
+* Supervisor: Alexey Malakhov
 <br>
 
 ### Instructor
