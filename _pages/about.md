@@ -38,16 +38,6 @@ My research has been accepted in Review of Financial Studies and has been presen
 * Supervisor: Jared Williams
 <br>
 
-## Skills
-* **Problem Solving**: Strong analytical and critical thinking abilities to tackle complex issues.
-* **Coding**:
-  * **Python**: Proficient in data analysis, scripting, and automation.
-  * **Stata**: Experienced in statistical analysis and econometrics.
-  * **C++**: Skilled in object-oriented programming and algorithm development.
-* **Cloud Computing with Big Data**: Hands-on experience with cloud platforms and big data technologies.
-* **Machine Learning/Deep Learning**: Knowledgeable in building and deploying machine learning models.
-<br>
-
 ## <a id="Publications"></a>Publications
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
@@ -75,6 +65,15 @@ My research has been accepted in Review of Financial Studies and has been presen
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
 
+## Skills
+* **Problem Solving**: Strong analytical and critical thinking abilities to tackle complex issues.
+* **Coding**:
+  * **Python**: Proficient in data analysis, scripting, and automation.
+  * **Stata**: Experienced in statistical analysis and econometrics.
+  * **C++**: Skilled in object-oriented programming and algorithm development.
+* **Cloud Computing with Big Data**: Hands-on experience with cloud platforms and big data technologies.
+* **Machine Learning/Deep Learning**: Knowledgeable in building and deploying machine learning models.
+<br>
 
 ## Research Assistant
 **University of South Florida, Tampa, FL**  
