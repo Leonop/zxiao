@@ -1,5 +1,5 @@
 ---
-title: "How Do the Narratives Update Investors' Beliefs? Evidence from Reddit and YouTube, 2024, with Tengfei Zhang and Williams Cong"
+title: "How Do the Narratives Update Investors' Beliefs? Evidence from Reddit and YouTube, 2024, with Tengfei Zhang and Will Cong"
 collection: workinprogress
 category: manuscripts
 # permalink: https://academic.oup.com/rfs/advance-article-abstract/doi/10.1093/rfs/hhad098/7486572
