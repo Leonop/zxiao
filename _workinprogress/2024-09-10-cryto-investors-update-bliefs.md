@@ -16,4 +16,17 @@ summary: "This study examines how crypto narratives influence retail investors' 
 This study examines how crypto narratives influence retail investors' beliefs and their effects on cryptocurrency returns and liquidity. It tests theories on extrapolative beliefs and excess volatility, using machine learning to analyze Reddit posts. The research highlights the role of biased beliefs in shaping market outcomes.
 </div>
 
-[Back](/zxiao/)
+<div style="margin-top: 20px;">
+    <a href="/zxiao/" class="btn btn-primary" style="
+        display: inline-block;
+        padding: 10px 20px;
+        font-size: 16px;
+        font-weight: bold;
+        color: #fff;
+        background-color: #007bff;
+        text-decoration: none;
+        border-radius: 5px;
+    ">
+        &larr; Back to Main Page
+    </a>
+</div>
