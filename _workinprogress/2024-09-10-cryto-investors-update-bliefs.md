@@ -10,7 +10,8 @@ date: 2024-09-10
 # paperurl: 'http://academicpages.github.io/files/paper1.pdf'
 summary: "This study examines how crypto narratives influence retail investors' beliefs and their effects on cryptocurrency returns and liquidity. It tests theories on extrapolative beliefs and excess volatility, using machine learning to analyze Reddit posts. The research highlights the role of biased beliefs in shaping market outcomes."
 ---
-![Bubble Narratives on Reddits and Bitcoin Prices](/zxiao/images/bitcoin_price_bubble_narratives.png)
+![Bubble Narratives on Reddits and Bitcoin Prices](https://leonop.github.io/zxiao/images/bitcoin_price_bubble_narratives.png)
+
 <div style="text-align: justify;">
 This study examines how crypto narratives influence retail investors' beliefs and their effects on cryptocurrency returns and liquidity. It tests theories on extrapolative beliefs and excess volatility, using machine learning to analyze Reddit posts. The research highlights the role of biased beliefs in shaping market outcomes.
 </div>
