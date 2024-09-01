@@ -12,4 +12,4 @@ summary: "This study examines how crypto narratives influence retail investors' 
 ---
 ![Bubble Narratives on Reddits and Bitcoin Prices](/zxiao/images/bitcoin_price_bubble_narratives.png)
 
-The contents above will be part of a list of publications, if the user clicks the link for the publication than the contents of section will be rendered as a full page, allowing you to provide more information about the paper for the reader. When publications are displayed as a single page, the contents of the above "citation" field will automatically be included below this section in a smaller font.
+This study examines how crypto narratives influence retail investors' beliefs and their effects on cryptocurrency returns and liquidity. It tests theories on extrapolative beliefs and excess volatility, using machine learning to analyze Reddit posts. The research highlights the role of biased beliefs in shaping market outcomes.
