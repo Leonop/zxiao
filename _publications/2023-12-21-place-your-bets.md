@@ -1,5 +1,5 @@
 ---
-title: "Place Your Bets? The Market Consequences of Investment Research on Reddit's Wallstreetbets. with Daniel Bradley, Jan Hanousek, Russell Jame, Published in The Reviews of Financial Studies, 2023"
+title: "Place Your Bets? The Market Consequences of Investment Research on Reddit's Wallstreetbets. with Daniel Bradley, Jan Hanousek, Russell Jame, Published in The Reviews of Financial Studies, 2024 (Editors' Choice)"
 collection: publications
 category: manuscripts
 # permalink: https://academic.oup.com/rfs/advance-article-abstract/doi/10.1093/rfs/hhad098/7486572
