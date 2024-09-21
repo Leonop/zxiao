@@ -8,10 +8,10 @@ date: 2024-09-10
 # venue: 'The Review of Financial Studies'
 # slidesurl: 'http://academicpages.github.io/files/slides1.pdf'
 # paperurl: 'http://academicpages.github.io/files/paper1.pdf'
-summary: "This study examines unique survey dataset from management teams of over 270 public firms to evaluate how exploitative and exploratory innovation strategies impact company performance."
+summary: "This paper investigates whether analysts' attention during earnings conference calls impacts firm outcomes. By examining the types and focus of questions posed by analysts, I assess how shifts in their attention influence firm performance and market reactions. The findings provide new insights into the role of analysts' engagement in corporate communication and its effects on firm value."
 ---
 
-This study examines unique survey dataset from management teams of over 270 public firms to evaluate how exploitative and exploratory innovation strategies impact company performance.
+
 
 <div style="margin-top: 20px;">
     <a href="/zxiao/" class="btn btn-primary" style="
