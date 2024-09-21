@@ -8,7 +8,7 @@ date: 2024-09-10
 # venue: 'The Review of Financial Studies'
 # slidesurl: 'http://academicpages.github.io/files/slides1.pdf'
 # paperurl: 'http://academicpages.github.io/files/paper1.pdf'
-summary: "This paper investigates whether analysts' attention during earnings conference calls impacts firm outcomes. By examining the types and focus of questions posed by analysts, I assess how shifts in their attention influence firm performance and market reactions. The findings provide new insights into the role of analysts' engagement in corporate communication and its effects on firm value."
+summary: "This paper investigates whether analysts' attention during earnings conference calls predicts firm outcomes. By examining the types and focus of questions posed by analysts, I assess how shifts in their attention across firms within their coverage in the same quarter generate signals that impact firm performance and market reactions. The findings offer new insights into the role of analysts' engagement in corporate communication and its predictive value for firm performance."
 ---
 
 
