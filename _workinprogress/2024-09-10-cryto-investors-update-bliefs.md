@@ -1,5 +1,5 @@
 ---
-title: "How Do the Narratives Update Investors' Beliefs? Evidence from Reddit, 2024 with Vivian Fang, Tengfei Zhang"
+title: "How Do the Narratives Update Investors' Beliefs? Evidence from Reddit, 2024 with Vivian Fang, and Tengfei Zhang"
 collection: workinprogress
 category: manuscripts
 # permalink: https://academic.oup.com/rfs/advance-article-abstract/doi/10.1093/rfs/hhad098/7486572
