@@ -23,7 +23,7 @@ When you are initially working your website, it is very useful to be able to pre
 1. cd /Users/leono1/Dropbox/Work/personal_website
 2. Enter virtual environment "source pw_envs/bin/activate"
 3. cd zxiao
-4. jekyll serve --baseurl="/zxiao"
+4. bundle exec jekyll serve -l -H localhost 
 5. Clone the repository and made updates as detailed above.
 6. Make sure you have ruby-dev, bundler, and nodejs installed
     
