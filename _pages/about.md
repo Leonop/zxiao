@@ -8,7 +8,7 @@ redirect_from:
 ---
 <p style="text-align: justify;">
 I am a visiting assistant professor from Sam M. Walton Business Colledge, University of Arkansas. My research broadly focuses on investment and corporate finance. 
-I am interested in impact of harnessing advanced financial technology and big data in financial market, corporations and financial intermediaries, and the application of machine learning and AI in Finance. Currentlly, I am focussing on developing measures of beliefs with applications to asset pricing and behavioral economics.
+I am interested in impact of harnessing advanced financial technology and big data in financial market, corporations and financial intermediaries, and the application of machine learning and AI in Finance. Currentlly, I am focusing on developing measures of beliefs with applications to asset pricing and behavioral economics.
 </p>
 
 ## Research Activities
