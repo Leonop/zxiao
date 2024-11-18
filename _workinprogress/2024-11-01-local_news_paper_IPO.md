@@ -1,17 +1,16 @@
 ---
-title: "How Does the Innovation Strategy impact Company Performance?, 2024, with Jared Williams and Daneels Erwin"
+title: "Does Local News Paper Impact IPO Valuation, 2024, with Shaddy Douidar, Serhat Yildiz, and Joseph Halford"
 collection: workinprogress
 category: manuscripts
 # permalink: https://academic.oup.com/rfs/advance-article-abstract/doi/10.1093/rfs/hhad098/7486572
 # excerpt: 'This paper is about the number 1. The number 2 is left for future work.'
-date: 2024-12-31
+date: 2024-11-01
 # venue: 'The Review of Financial Studies'
 # slidesurl: 'http://academicpages.github.io/files/slides1.pdf'
 # paperurl: 'http://academicpages.github.io/files/paper1.pdf'
-summary: "This study examines unique survey dataset from management teams of over 270 public firms to evaluate how exploitative and exploratory innovation strategies impact company performance."
+summary: ""
 ---
 
-This study examines unique survey dataset from management teams of over 270 public firms to evaluate how exploitative and exploratory innovation strategies impact company performance.
 
 
 <div style="margin-top: 20px;">

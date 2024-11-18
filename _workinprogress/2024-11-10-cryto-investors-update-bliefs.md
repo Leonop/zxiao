@@ -4,7 +4,7 @@ collection: workinprogress
 category: manuscripts
 # permalink: https://academic.oup.com/rfs/advance-article-abstract/doi/10.1093/rfs/hhad098/7486572
 # excerpt: 'This paper is about the number 1. The number 2 is left for future work.'
-date: 2024-09-10
+date: 2024-01-01
 # venue: 'The Review of Financial Studies'
 # slidesurl: 'http://academicpages.github.io/files/slides1.pdf'
 # paperurl: 'http://academicpages.github.io/files/paper1.pdf'
