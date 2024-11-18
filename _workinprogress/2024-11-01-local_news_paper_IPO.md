@@ -1,5 +1,5 @@
 ---
-title: "Do Local Newspaper Closures Influence IPO Valuations?, 2024, with Shaddy Douidar, Serhat Yildiz, and Joseph Halford"
+title: "Do Local Newspaper Closures Lead to IPO Underpricing?, 2024, with Shaddy Douidar, Serhat Yildiz, and Joseph Halford"
 collection: workinprogress
 category: manuscripts
 # permalink: https://academic.oup.com/rfs/advance-article-abstract/doi/10.1093/rfs/hhad098/7486572
