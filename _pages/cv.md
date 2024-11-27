@@ -40,8 +40,8 @@ redirect_from:
 ### Research Assistant
 **University of South Florida, Tampa, FL**  
 *Jan 2019 - Dec 2021*  
-* Duties included using RPA and Scrapy techniques to collect analysts' conference activities from "thefly.com". The work was published in the Journal of Finance in 2022.
-* Supervisor: Daniel Bradley
+* In 2019, I conducted research assistant work involving data collection and cleaning for the paper ["Non-Deal Roadshows, Informed Trading, and Analyst Conflicts of Interest"](http://russelljame.com/ndr_jf_2022.pdf), which was subsequently published in the Journal of Finance in 2022.
+* Supervisor: Daniel Bradley, Jared Williams
 <br>
 
 ### Teaching Assistant
