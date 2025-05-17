@@ -12,7 +12,7 @@ redirect_from:
 ## Education
 * **Ph.D. in Finance** (Support Major: Information Systems), University of South Florida, 2024
 * **M.S. in Business Analytics & Information Systems**, University of South Florida, 2019
-* **M.S. in Finance** (Minor: Business Analytics & Information Systems), University of South Florida, 2018
+* **M.S. in Finance**, University of South Florida, 2018
 * **B.S. in Electrical Engineering**, Wuhan University of Science and Technology, 2014
 <br>
 
