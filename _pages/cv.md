@@ -17,11 +17,15 @@ redirect_from:
 <br>
 
 ## Academic Experience
+### Lecturer of Finance
+** The University of Auckland, Auckland, New Zealand
+*May 2025 - Now
+* Duties include research and teaching Business Info 716 Machine Learning in FinTech.
+
 ### Visiting Assistant Professor
 **University of Arkansas, Fayetteville, AR**  
-*Aug 2024 - Present*  
-* Duties include teaching FINN36003 Corporate Finance (3 Sections).
-* Supervisor: Alexey Markov
+*Aug 2024 - May 2025*  
+* Duties include research and teaching FINN36003 Corporate Finance and FIN 10003 Personal Finance.
 <br>
 
 ### Instructor
