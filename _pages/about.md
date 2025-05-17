@@ -13,7 +13,7 @@ Currently, my work centers on developing measures of beliefs with applications t
 
 ## Research Activities
 <p style="text-align: justify;">
-My research has been published in Review of Financial Studies and has been presented at pretigious conference, such as the FMA annual meeting, Asia/Pacific FMA, FARS, Texas A&M Young Scholars Conference, Southern Finance Association annul meeting, Asia/Pacific FMA, Florida Finance Conference et al. It also has been featured on Bloomberg, Epoch Times,and Money.com et al.
+My research has been published in Review of Financial Studies and has been presented at prestigious conferences, such as the FMA annual meeting, Asia/Pacific FMA, FMA European, FARS, Texas A&M Young Scholars Conference, Southern Finance Association annual meeting, Asia/Pacific FMA, Florida Finance Conference et al. It also has been featured on Bloomberg, Epoch Times, and Money.com et al.
 </p>
 
 ## Education
@@ -24,7 +24,7 @@ My research has been published in Review of Financial Studies and has been prese
 <br>
 
 ## Academic Experience
-### Lecturer of Finance (TTAP Equivalent in the North America)
+### Lecturer of Finance (equivalent to tenure-track assistant professor in North America)
 **The University of Auckland, Auckland, NZ**
 *June 2025 - Present*
 * Duties include research, teaching MBA courses on Machine Learning in FinTech, and supervising graduate students.
@@ -94,14 +94,14 @@ My research has been published in Review of Financial Studies and has been prese
 * Supervisor: Jianping Qi
 <br>
 
-## Service and leadership
-**Session Chair: Financial Management Association Annual Meeting, 2024, Grapevine TX**
+## Service and Leadership
+**Session Chair: Financial Management Association Annual Meeting, 2024, Grapevine, TX**
 * Information Quality & Market Efficiency*
-* Oct 19th, 2024
+* October 19, 2024
   
 **Session Chair: Southern Finance Association Annual Meeting, Palm Beach Gardens, FL**
 * Market Dynamics and Real Estate
-* Nov 23rd, 2024
+* November 23, 2024
 <br>
 
 **Adhoc Referee: Southern Finance Association**
