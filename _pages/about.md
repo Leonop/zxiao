@@ -7,8 +7,8 @@ redirect_from:
   - /about.html
 ---
 <p style="text-align: justify;">
-I am a visiting assistant professor from Sam M. Walton Business Colledge, University of Arkansas. My research broadly focuses on investment and corporate finance. 
-I am interested in impact of harnessing advanced financial technology and big data in financial market, corporations and financial intermediaries, and the application of machine learning and AI in Finance. Currentlly, I am focusing on developing measures of beliefs with applications to asset pricing and behavioral economics.
+I am a Lecturer of Finance at the Business School, University of Auckland. My research broadly focuses on investment and corporate finance. I am particularly interested in the impact of advanced financial technology and big data on financial markets, corporations, and financial intermediaries, as well as the application of machine learning and artificial intelligence in finance.
+Currently, my work centers on developing measures of beliefs with applications to asset pricing and behavioral economics.
 </p>
 
 ## Research Activities
@@ -19,16 +19,21 @@ My research has been published in Review of Financial Studies and has been prese
 ## Education
 * **Ph.D. in Finance** (Support Major: Information Systems), University of South Florida, 2024
 * **M.S. in Business Analytics & Information Systems**, University of South Florida, 2019
-* **M.S. in Finance** (Minor: Business Analytics & Information Systems), University of South Florida, 2018
+* **M.S. in Finance**, University of South Florida, 2018
 * **B.S. in Electrical Engineering**, Wuhan University of Science and Technology, 2014
 <br>
 
 ## Academic Experience
+### Lecturer of Finance (TTAP Equivalent in the North America)
+**The University of Auckland, Auckland, NZ**
+*June 2025 - Present*
+* Duties include research, teaching MBA courses on Machine Learning in FinTech, and supervising graduate students.
+<br>
+
 ### Visiting Assistant Professor
 **University of Arkansas, Fayetteville, AR**  
 *Aug 2024 - Present*  
 * Duties include teaching FINN36003 Corporate Finance (3 Sections).
-* Supervisor: Alexey Malakhov
 <br>
 
 ### Instructor
