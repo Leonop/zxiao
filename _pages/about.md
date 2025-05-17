@@ -32,7 +32,7 @@ My research has been published in Review of Financial Studies and has been prese
 
 ### Visiting Assistant Professor
 **University of Arkansas, Fayetteville, AR**  
-*Aug 2024 - Present*  
+*Aug 2024 - May 2025*  
 * Duties include teaching FINN36003 Corporate Finance (3 Sections).
 <br>
 
