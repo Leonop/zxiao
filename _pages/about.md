@@ -7,8 +7,8 @@ redirect_from:
   - /about.html
 ---
 <p style="text-align: justify;">
-I am a Lecturer of Finance at the Business School, University of Auckland. My research broadly focuses on investment and corporate finance. I am particularly interested in the impact of advanced financial technology and big data on financial markets, corporations, and financial intermediaries, as well as the application of machine learning and artificial intelligence in finance.
-Currently, my work centers on developing measures of beliefs with applications to asset pricing and behavioral economics.
+I am a Lecturer (Assistant Professor) of Finance at the University of Auckland (UoA). My research broadly focuses on investment and corporate finance. I am particularly interested in the impact of advanced financial technology and big data on financial markets, corporations, and financial intermediaries, as well as the application of machine learning and artificial intelligence in finance.
+Currently, my work centers on developing measures of beliefs with applications to asset pricing and behavioral economics. Prior to joining the University of Auckland, I spent a year as a visiting scholar at the University of Arkansas and earned my Ph.D. in Finance from the University of South Florida.
 </p>
 
 ## Research Activities
