@@ -14,7 +14,7 @@ summary: "Preliminary Results Obtained"
 
 
 <div style="margin-top: 20px;">
-    <a href="/zxiao/" class="btn btn-primary" style="
+    <a href="/" class="btn btn-primary" style="
         display: inline-block;
         padding: 10px 20px;
         font-size: 16px;
